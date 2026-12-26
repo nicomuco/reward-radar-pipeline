@@ -1,0 +1,79 @@
+offers:
+  - id: cpi-install-sample
+    title: "[유형 예시] 앱 설치·첫 실행형 (CPI)"
+    platform: Freecash
+    linkId: freecash-official
+    freeToPlay: "yes"
+    difficulty: easy
+    estimatedDays: 1
+    dailyHours: 0.2
+    maxRewardKrw: 2000
+    realisticRewardKrw: 1000
+    trackingStability: high
+    note: "유형 예시 — 오퍼별 실측치 변동. 신규 설치 및 첫 실행만 요구해 실패 위험이 낮지만 단가가 작음."
+    verifiedAt: 2026-12-26
+  - id: casual-puzzle-early
+    title: "[유형 예시] 캐주얼 퍼즐 초반 구간"
+    platform: Freecash
+    linkId: freecash-official
+    freeToPlay: "yes"
+    difficulty: easy
+    estimatedDays: 5
+    dailyHours: 1
+    maxRewardKrw: 25000
+    realisticRewardKrw: 8000
+    trackingStability: high
+    note: "유형 예시 — 광고 시청이 많으나 무과금으로 초중반 단계만 회수하기 유리."
+    verifiedAt: 2026-12-26
+  - id: merge-midgame
+    title: "[유형 예시] 병합(Merge) 게임 중반 목표"
+    platform: Freecash
+    linkId: freecash-official
+    freeToPlay: "partial"
+    difficulty: medium
+    estimatedDays: 14
+    dailyHours: 1.5
+    maxRewardKrw: 80000
+    realisticRewardKrw: 20000
+    trackingStability: medium
+    note: "유형 예시 — 에너지 회복 대기 시간이 길어 마지막 상위 미션은 소과금 압박이 있음."
+    verifiedAt: 2026-12-26
+  - id: slg-castle-builder
+    title: "[유형 예시] SLG 전략 성채 레벨업형"
+    platform: Freecash
+    linkId: freecash-official
+    freeToPlay: "partial"
+    difficulty: hard
+    estimatedDays: 21
+    dailyHours: 2.5
+    maxRewardKrw: 220000
+    realisticRewardKrw: 45000
+    trackingStability: medium
+    note: "유형 예시 — 광고에 표시되는 최대 금액은 최상위 성채+과금 조건 합산치인 경우가 많음."
+    verifiedAt: 2026-12-26
+  - id: first-purchase-payback
+    title: "[유형 예시] 첫 인앱결제 페이백형"
+    platform: Swagbucks
+    linkId: swagbucks-official
+    freeToPlay: "paid"
+    difficulty: easy
+    estimatedDays: 1
+    dailyHours: 0.5
+    maxRewardKrw: 30000
+    realisticRewardKrw: 5000
+    trackingStability: medium
+    note: "유형 예시 — 순수익이 아니라 결제 금액 일부를 돌려받는 구조이므로 미결제 시 ROI 계산 필수."
+    verifiedAt: 2026-12-26
+  - id: daily-survey-routine
+    title: "[유형 예시] 글로벌 설문조사 반복 루틴"
+    platform: ySense
+    linkId: ysense-official
+    freeToPlay: "yes"
+    difficulty: medium
+    estimatedDays: 7
+    dailyHours: 1
+    maxRewardKrw: 18000
+    realisticRewardKrw: 6000
+    trackingStability: low
+    note: "유형 예시 — 대상자 조건 불일치(스크리닝 아웃) 탈락 시간이 포함돼 체감 시급이 변동됨."
+    verifiedAt: 2026-12-26

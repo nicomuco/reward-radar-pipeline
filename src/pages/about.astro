@@ -1,0 +1,39 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getSiteData } from "../lib/site.ts";
+
+const { site } = getSiteData();
+---
+
+<BaseLayout
+  title="운영 정책 및 추천인·제휴 고지"
+  description={`${site.siteTitle}의 검증 원칙과 경제적 이해관계 표시 정책`}
+  canonicalPath="about/"
+>
+  <article class="article-shell">
+    <header class="article-header">
+      <h1>운영 정책 및 추천인·제휴 고지</h1>
+      <p class="article-desc">
+        {site.siteTitle}은(는) 공식 정책·오퍼 구조·실수익 시급 관점에서 리워드 앱과 게임 미션을 정리합니다.
+      </p>
+    </header>
+
+    <div class="article-body">
+      <h2>작성 및 검증 원칙</h2>
+      <ul>
+        <li>확정되지 않은 수익을 보장하거나 과장하는 표현은 발행 전 자동 품질 검사로 차단합니다.</li>
+        <li>부정 방지·약관 위반을 유발하는 우회 수단은 다루지 않으며, 계정 보호와 정산 주의사항을 중심으로 안내합니다.</li>
+        <li>보상 금액·출금 최소 기준·수수료는 국가 및 시점에 따라 달라질 수 있으므로 이용 전 공식 페이지에서 최종 확인하세요.</li>
+      </ul>
+
+      <h2>추천인 · 제휴 마케팅 고지</h2>
+      <p>{site.disclosureTexts.referral}</p>
+      <p>{site.disclosureTexts.general}</p>
+      <p>{site.disclosureTexts.coupang}</p>
+      <p>
+        추천인 또는 제휴 링크가 활성화된 문서에는 본문 상단에 별도 안내 배너가 표시되며, 외부 제휴 링크에는
+        <code>rel="sponsored noopener noreferrer"</code> 속성을 부여합니다.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

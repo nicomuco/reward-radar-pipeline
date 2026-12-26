@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HourlyWageCalculator from "../components/HourlyWageCalculator.astro";
+import MissionFilterTable from "../components/MissionFilterTable.astro";
+import { getSiteData } from "../lib/site.ts";
+
+const { site } = getSiteData();
+---
+
+<BaseLayout
+  title="시급 계산기 · 미션 필터 도구"
+  description={`${site.siteTitle}의 게임·앱테크 미션 실수익 시급 계산기와 유형별 비교 필터`}
+  canonicalPath="tools/"
+>
+  <section class="hero">
+    <h1>시급 계산기 · 미션 필터</h1>
+    <p>시작 전에 <strong>예상 보상 대비 실제 시급</strong>과 무과금·트래킹 안정성을 먼저 점검해 보세요.</p>
+  </section>
+
+  <HourlyWageCalculator />
+  <MissionFilterTable />
+</BaseLayout>

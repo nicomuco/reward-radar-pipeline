@@ -1,0 +1,103 @@
+topics:
+  - id: topic-20261226-001
+    status: published
+    title: 프리캐쉬(Freecash) 수익 구조와 현실적인 기대 수익 정리
+    category: start-guide
+    keywords:
+      - 프리캐쉬 수익 구조
+      - Freecash 후기
+      - 게임 리워드 원리
+    summary: GPT·오퍼월 기반 CPI/CPA 과금 구조와 광고 속 고액 보상의 실제 구성을 객관적으로 정리
+    source_urls:
+      - https://freecash.com/
+    link_ids:
+      - freecash-official
+    priority: 10
+    slug: freecash-revenue-model-reality
+    created_at: 2026-12-26
+  - id: topic-20261226-002
+    status: published
+    title: 프리캐쉬 트래킹 누락 안 나게 하는 안드로이드 필수 설정 체크리스트
+    category: troubleshooting
+    keywords:
+      - 프리캐쉬 트래킹 안됨
+      - 프리캐쉬 추적 설정
+      - 안드로이드 광고ID 설정
+    summary: 미션 완료 후 보상 누락을 줄이기 위한 안드로이드 설치·권한·네트워크 사전 점검 항목
+    source_urls:
+      - https://freecash.com/
+    link_ids:
+      - freecash-official
+    priority: 9
+    slug: freecash-tracking-checklist-android
+    created_at: 2026-12-26
+  - id: topic-20261226-003
+    status: published
+    title: 프리캐쉬 출금 방법·최소 금액·수수료 비교 (PayPal·기프트카드·코인)
+    category: start-guide
+    keywords:
+      - 프리캐쉬 출금
+      - 프리캐쉬 페이팔
+      - 프리캐쉬 수수료
+    summary: 주요 출금 수단별 최소 기준·속도·수수료 확인 포인트를 한눈에 비교
+    source_urls:
+      - https://freecash.com/
+      - https://www.paypal.com/kr/home
+    link_ids:
+      - freecash-official
+      - paypal-kr
+    priority: 9
+    slug: freecash-withdrawal-methods-fees
+    created_at: 2026-12-26
+  - id: topic-20261226-004
+    status: published
+    title: 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
+    category: troubleshooting
+    keywords:
+      - 프리캐쉬 계정 정지
+      - 프리캐쉬 본인인증
+      - 프리캐쉬 출금 거절
+    summary: 출금 심사 단계에서 계정이 제한되지 않도록 지켜야 할 기본 원칙과 KYC 준비 안내
+    source_urls:
+      - https://freecash.com/
+    link_ids:
+      - freecash-official
+    priority: 8
+    slug: freecash-account-ban-prevention
+    created_at: 2026-12-26
+  - id: topic-20261226-005
+    status: published
+    title: 무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
+    category: game-reviews
+    keywords:
+      - 프리캐쉬 무과금 게임
+      - 게임 앱테크 시급
+      - 페이백 미션 계산
+    summary: 게임 유형별 소요 시간과 과금 함정을 시급 기준으로 판별하는 체크 방법과 계산기 활용법
+    source_urls:
+      - https://freecash.com/
+    link_ids:
+      - freecash-official
+    priority: 8
+    slug: f2p-vs-payback-hourly-wage
+    created_at: 2026-12-26
+  - id: topic-20261226-006
+    status: published
+    title: 프리캐쉬 vs 글로벌 리워드·설문 플랫폼 비교 (Swagbucks·ySense)
+    category: platforms
+    keywords:
+      - 프리캐쉬 대안
+      - Swagbucks 비교
+      - ySense 설문조사
+    summary: 게임 미션형과 설문·캐시백형 글로벌 GPT 플랫폼의 강점·출금·적합 대상 비교
+    source_urls:
+      - https://freecash.com/
+      - https://www.swagbucks.com/
+      - https://www.ysense.com/
+    link_ids:
+      - freecash-official
+      - swagbucks-official
+      - ysense-official
+    priority: 8
+    slug: reward-platforms-comparison-guide
+    created_at: 2026-12-26

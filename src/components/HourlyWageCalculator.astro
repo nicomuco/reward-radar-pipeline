@@ -1,0 +1,114 @@
+---
+import { DEFAULT_MIN_WAGE_KRW } from "../lib/reward-math.ts";
+---
+
+<section class="widget-card" id="wage-calculator">
+  <div class="widget-head">
+    <h2>실수익 · 시급 계산기</h2>
+    <p>광고 속 최대 금액이 아니라 <strong>실제 달성 가능한 보상</strong>과 투자 시간을 넣어 냉정하게 효율을 따져보세요.</p>
+  </div>
+
+  <div class="calc-grid">
+    <label class="calc-field">
+      <span>예상 보상 (원)</span>
+      <input id="calc-reward" type="number" min="0" step="100" value="15000" />
+    </label>
+    <label class="calc-field">
+      <span>하루 투자 시간 (시간)</span>
+      <input id="calc-daily-hours" type="number" min="0.1" step="0.5" value="1.5" />
+    </label>
+    <label class="calc-field">
+      <span>진행 일수 (일)</span>
+      <input id="calc-days" type="number" min="1" step="1" value="7" />
+    </label>
+    <label class="calc-field">
+      <span>비교 기준 최저시급 (원)</span>
+      <input id="calc-min-wage" type="number" min="1" step="10" value={DEFAULT_MIN_WAGE_KRW} />
+    </label>
+  </div>
+
+  <div class="calc-result" aria-live="polite">
+    <div class="calc-metric">
+      <span class="calc-label">총 투자 시간</span>
+      <strong id="calc-total-hours">10.5시간</strong>
+    </div>
+    <div class="calc-metric">
+      <span class="calc-label">예상 시급</span>
+      <strong id="calc-hourly-wage">1,429원/h</strong>
+    </div>
+    <div class="calc-metric">
+      <span class="calc-label">최저시급 대비</span>
+      <strong id="calc-ratio">14.2%</strong>
+    </div>
+  </div>
+
+  <p id="calc-feedback" class="calc-feedback calc-tone-low">
+    낮은 효율 (단순 보상 목적이면 비추천)
+  </p>
+</section>
+
+<script>
+  const rewardEl = document.getElementById("calc-reward") as HTMLInputElement | null;
+  const dailyEl = document.getElementById("calc-daily-hours") as HTMLInputElement | null;
+  const daysEl = document.getElementById("calc-days") as HTMLInputElement | null;
+  const minWageEl = document.getElementById("calc-min-wage") as HTMLInputElement | null;
+
+  const totalOut = document.getElementById("calc-total-hours");
+  const hourlyOut = document.getElementById("calc-hourly-wage");
+  const ratioOut = document.getElementById("calc-ratio");
+  const feedbackOut = document.getElementById("calc-feedback");
+
+  function updateCalculator() {
+    const reward = Number(rewardEl?.value);
+    const daily = Number(dailyEl?.value);
+    const days = Number(daysEl?.value);
+    const minWage = Number(minWageEl?.value);
+
+    const invalid =
+      !Number.isFinite(reward) ||
+      !Number.isFinite(daily) ||
+      !Number.isFinite(days) ||
+      !Number.isFinite(minWage) ||
+      reward < 0 ||
+      daily <= 0 ||
+      days <= 0 ||
+      minWage <= 0;
+
+    if (invalid) {
+      if (totalOut) totalOut.textContent = "0시간";
+      if (hourlyOut) hourlyOut.textContent = "0원/h";
+      if (ratioOut) ratioOut.textContent = "0%";
+      if (feedbackOut) {
+        feedbackOut.className = "calc-feedback calc-tone-mid";
+        feedbackOut.textContent = "하루 시간, 진행 일수, 기준 시급은 0보다 큰 숫자를 입력해 주세요.";
+      }
+      return;
+    }
+
+    const totalHours = Number((daily * days).toFixed(2));
+    const hourly = Math.round(reward / totalHours);
+    const ratio = Number(((hourly / minWage) * 100).toFixed(1));
+
+    if (totalOut) totalOut.textContent = `${totalHours}시간`;
+    if (hourlyOut) hourlyOut.textContent = `${hourly.toLocaleString("ko-KR")}원/h`;
+    if (ratioOut) ratioOut.textContent = `${ratio}%`;
+
+    if (feedbackOut) {
+      if (ratio >= 50) {
+        feedbackOut.className = "calc-feedback calc-tone-good";
+        feedbackOut.textContent = "비교적 양호 (자투리 시간 활용 적합)";
+      } else if (ratio >= 20) {
+        feedbackOut.className = "calc-feedback calc-tone-mid";
+        feedbackOut.textContent = "보통 이하 (게임 자체를 즐길 때만 추천)";
+      } else {
+        feedbackOut.className = "calc-feedback calc-tone-low";
+        feedbackOut.textContent = "낮은 효율 (단순 보상 목적이면 비추천)";
+      }
+    }
+  }
+
+  for (const el of [rewardEl, dailyEl, daysEl, minWageEl]) {
+    el?.addEventListener("input", updateCalculator);
+  }
+  updateCalculator();
+</script>

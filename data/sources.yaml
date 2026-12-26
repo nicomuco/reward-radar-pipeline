@@ -1,0 +1,11 @@
+sources:
+  - id: freecash-blog
+    name: Freecash Official
+    url: https://freecash.com/academy
+    category: start-guide
+    enabled: false
+  - id: reddit-beermoney
+    name: Beermoney Global (참고용 비활성)
+    url: https://www.reddit.com/r/beermoney/.rss
+    category: platforms
+    enabled: false

@@ -1,0 +1,159 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import { parse as parseYaml } from "yaml";
+import { calculateWageMetrics, type OfferEntry } from "../lib/reward-math.ts";
+
+const offersPath = path.join(process.cwd(), "data", "offers.yaml");
+const raw = fs.existsSync(offersPath) ? fs.readFileSync(offersPath, "utf8") : "offers: []";
+const parsed = parseYaml(raw) as { offers?: OfferEntry[] };
+const offers = Array.isArray(parsed?.offers) ? parsed.offers : [];
+
+const f2pLabel: Record<string, string> = {
+  yes: "무과금",
+  partial: "부분 과금 압박",
+  paid: "과금·페이백",
+};
+const diffLabel: Record<string, string> = {
+  easy: "낮음",
+  medium: "중간",
+  hard: "높음",
+};
+const trackLabel: Record<string, string> = {
+  high: "높음",
+  medium: "보통",
+  low: "낮음",
+};
+---
+
+<section class="widget-card" id="mission-filter">
+  <div class="widget-head">
+    <h2>게임·미션 유형 비교 필터</h2>
+    <p>조건을 조합해 무과금 가능 여부, 난이도, 트래킹 안정성별 현실 시급 기준치를 비교해 보세요.</p>
+  </div>
+
+  <div class="filter-bar" role="region" aria-label="미션 필터">
+    <label class="filter-field">
+      <span>과금 조건</span>
+      <select id="filter-f2p">
+        <option value="all">전체</option>
+        <option value="yes">무과금</option>
+        <option value="partial">부분 과금 압박</option>
+        <option value="paid">과금·페이백</option>
+      </select>
+    </label>
+    <label class="filter-field">
+      <span>난이도</span>
+      <select id="filter-diff">
+        <option value="all">전체</option>
+        <option value="easy">낮음</option>
+        <option value="medium">중간</option>
+        <option value="hard">높음</option>
+      </select>
+    </label>
+    <label class="filter-field">
+      <span>트래킹 안정성</span>
+      <select id="filter-track">
+        <option value="all">전체</option>
+        <option value="high">높음</option>
+        <option value="medium">보통</option>
+        <option value="low">낮음</option>
+      </select>
+    </label>
+    <label class="filter-field filter-search">
+      <span>키워드 검색</span>
+      <input id="filter-query" type="search" placeholder="예: 퍼즐, 설문, Freecash" />
+    </label>
+  </div>
+
+  <div class="widget-status-line">
+    <span id="filter-count">총 {offers.length}건 표시</span>
+    <span class="muted-note">※ 수치는 유형별 예시 기준치이며, 실제 오퍼 보상·조건은 시점별로 달라집니다.</span>
+  </div>
+
+  <div class="table-scroll">
+    <table class="offer-table">
+      <thead>
+        <tr>
+          <th>유형 / 플랫폼</th>
+          <th>과금</th>
+          <th>난이도</th>
+          <th>트래킹</th>
+          <th>예상 소요</th>
+          <th>최대 / 현실 보상</th>
+          <th>추정 시급</th>
+        </tr>
+      </thead>
+      <tbody id="offer-tbody">
+        {offers.map((offer) => {
+          const metrics = calculateWageMetrics({
+            rewardKrw: offer.realisticRewardKrw,
+            dailyHours: offer.dailyHours,
+            days: offer.estimatedDays,
+          });
+          return (
+            <tr
+              data-f2p={offer.freeToPlay}
+              data-diff={offer.difficulty}
+              data-track={offer.trackingStability}
+              data-search={`${offer.title} ${offer.platform} ${offer.note}`.toLowerCase()}
+            >
+              <td>
+                <div class="offer-title">{offer.title}</div>
+                <div class="offer-sub">{offer.platform} · {offer.note}</div>
+              </td>
+              <td><span class={`pill pill-f2p-${offer.freeToPlay}`}>{f2pLabel[offer.freeToPlay] ?? offer.freeToPlay}</span></td>
+              <td>{diffLabel[offer.difficulty] ?? offer.difficulty}</td>
+              <td><span class={`pill pill-track-${offer.trackingStability}`}>{trackLabel[offer.trackingStability] ?? offer.trackingStability}</span></td>
+              <td>{offer.estimatedDays}일 (총 {metrics.totalHours}h)</td>
+              <td>{offer.maxRewardKrw.toLocaleString("ko-KR")}원 / <strong>{offer.realisticRewardKrw.toLocaleString("ko-KR")}원</strong></td>
+              <td><strong>{metrics.hourlyWageKrw.toLocaleString("ko-KR")}원/h</strong></td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <p id="offer-empty" class="empty-state" hidden>
+    선택한 조건에 맞는 미션 유형이 없습니다. 필터를 '전체'로 완화하거나 검색어를 지워보세요.
+  </p>
+</section>
+
+<script>
+  const f2pEl = document.getElementById("filter-f2p") as HTMLSelectElement | null;
+  const diffEl = document.getElementById("filter-diff") as HTMLSelectElement | null;
+  const trackEl = document.getElementById("filter-track") as HTMLSelectElement | null;
+  const queryEl = document.getElementById("filter-query") as HTMLInputElement | null;
+  const countEl = document.getElementById("filter-count");
+  const emptyEl = document.getElementById("offer-empty");
+  const tbodyEl = document.getElementById("offer-tbody");
+
+  function applyOfferFilter() {
+    if (!tbodyEl) return;
+    const f2p = (f2pEl?.value ?? "all").toLowerCase();
+    const diff = (diffEl?.value ?? "all").toLowerCase();
+    const track = (trackEl?.value ?? "all").toLowerCase();
+    const query = (queryEl?.value ?? "").trim().toLowerCase();
+
+    const rows = Array.from(tbodyEl.querySelectorAll("tr"));
+    let visible = 0;
+    for (const row of rows) {
+      const okF2p = f2p === "all" || row.dataset.f2p === f2p;
+      const okDiff = diff === "all" || row.dataset.diff === diff;
+      const okTrack = track === "all" || row.dataset.track === track;
+      const okQuery = !query || (row.dataset.search ?? "").includes(query);
+      const show = okF2p && okDiff && okTrack && okQuery;
+      row.hidden = !show;
+      if (show) visible++;
+    }
+
+    if (countEl) countEl.textContent = `총 ${visible}건 표시`;
+    if (emptyEl) emptyEl.hidden = visible > 0;
+  }
+
+  f2pEl?.addEventListener("change", applyOfferFilter);
+  diffEl?.addEventListener("change", applyOfferFilter);
+  trackEl?.addEventListener("change", applyOfferFilter);
+  queryEl?.addEventListener("input", applyOfferFilter);
+</script>
