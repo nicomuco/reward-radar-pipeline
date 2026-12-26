@@ -3,12 +3,12 @@ links:
     name: Freecash (프리캐쉬)
     category: reward-platform
     provider: freecash
-    status: pending_affiliate
-    affiliate_url: ""
+    status: active
+    affiliate_url: https://freecash.com/r/3GUZDE
     official_url: https://freecash.com/
     disclosure_type: referral
     price_note: 무료 가입 / 게임·설문 오퍼별 보상과 출금 최소 금액은 시점·국가별 변동
-    commission_note: 추천인 티어 5%~30% (계정 발급 후 affiliate_url 입력 및 active 전환 예정)
+    commission_note: 추천인 프로그램(친구 초대 프로모션·티어 조건은 시점별 변동 가능)
     last_checked_at: 2026-12-26
   - id: swagbucks-official
     name: Swagbucks

@@ -1,12 +1,12 @@
 # 공유 요약본: 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
 
 - 카테고리: `troubleshooting`
-- 구분: 일반 정보 (유입·신뢰용)
+- 구분: 추천인 링크 (수익형)
 - 원문 URL: https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prevention/
 - 기준일: 2026-12-26
 
 ## 텔레그램용
-프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
+[추천인 링크 포함] 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
 
 - 리워드 플랫폼의 계정 제한은 미션 수행 중보다 출금 신청 시점에 집중적으로 발생하므로, 평소부터 부정 방지 오해의 소지를 없애는 것이 핵심입니다.
 - 1인 1계정, 실제 거주지 네트워크 유지, 기기 변조 금지라는 기본 원칙만 지켜도 대부분의 계정 정지 위험을 피할 수 있습니다.
@@ -15,13 +15,13 @@
 전체 비교 보기: https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prevention/
 
 ## X / 스레드용
-프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
+[추천인 링크 포함] 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
 리워드 플랫폼의 계정 제한은 미션 수행 중보다 출금 신청 시점에 집중적으로 발생하므로, 평소부터 부정 방지 오해의 소지를 없애는 것이 핵심입니다.
 https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prevention/
-#프리캐쉬정지 #KYC인증 #계정보호 #출금거절
+#프리캐쉬정지 #KYC인증 #계정보호 #출금거절 #광고
 
 ## 스레드 · 인스타 캡션용
-프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의), 시작 전에 놓치면 보상 못 받는 핵심 체크리스트입니다.
+[추천인 링크 포함] 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의), 시작 전에 놓치면 보상 못 받는 핵심 체크리스트입니다.
 
 - 리워드 플랫폼의 계정 제한은 미션 수행 중보다 출금 신청 시점에 집중적으로 발생하므로, 평소부터 부정 방지 오해의 소지를 없애는 것이 핵심입니다.
 - 1인 1계정, 실제 거주지 네트워크 유지, 기기 변조 금지라는 기본 원칙만 지켜도 대부분의 계정 정지 위험을 피할 수 있습니다.
@@ -29,10 +29,10 @@ https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prev
 
 자세한 비교표·체크리스트는 아래 글에서 확인하세요.
 https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prevention/
-#프리캐쉬정지 #KYC인증 #계정보호 #출금거절
+#프리캐쉬정지 #KYC인증 #계정보호 #출금거절 #광고
 
 ## 네이버 블로그 · 카페 · 브런치 요약용
-프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
+[추천인 링크 포함] 프리캐쉬 계정 정지·몰수 피하는 법 (네트워크·중복계정·KYC 주의)
 
 열심히 모은 포인트가 출금 심사 단계에서 동결되지 않도록 반드시 지켜야 할 기본 이용 원칙과 본인인증(KYC) 준비 사항을 정리했습니다.
 
@@ -46,4 +46,4 @@ https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prev
 - 출금 전에 어떤 개인정보와 정산 수단 일치가 필요한지 확인하려는 분
 
 원문 전체 보기: https://nicomuco.github.io/reward-radar-pipeline/posts/freecash-account-ban-prevention/
-#프리캐쉬정지 #KYC인증 #계정보호 #출금거절
+#프리캐쉬정지 #KYC인증 #계정보호 #출금거절 #광고

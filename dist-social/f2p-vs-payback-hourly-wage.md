@@ -1,12 +1,12 @@
 # 공유 요약본: 무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
 
 - 카테고리: `game-reviews`
-- 구분: 일반 정보 (유입·신뢰용)
+- 구분: 추천인 링크 (수익형)
 - 원문 URL: https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wage/
 - 기준일: 2026-12-26
 
 ## 텔레그램용
-무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
+[추천인 링크 포함] 무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
 
 - 게임 미션은 무과금으로 끊어 먹기 좋은 초중반 구간과 결제 비용이 숨어 있는 후반·페이백 구간을 분리해서 봐야 손해를 막을 수 있습니다.
 - 판단 공식은 단순합니다: (현실 보상 - 과금 비용) ÷ 총 투자 시간 = 실제 순시급.
@@ -15,13 +15,13 @@
 전체 비교 보기: https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wage/
 
 ## X / 스레드용
-무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
+[추천인 링크 포함] 무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
 게임 미션은 무과금으로 끊어 먹기 좋은 초중반 구간과 결제 비용이 숨어 있는 후반·페이백 구간을 분리해서 봐야 손해를 막을 수 있습니다.
 https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wage/
-#무과금게임 #페이백미션 #시급계산 #게임리워드
+#무과금게임 #페이백미션 #시급계산 #게임리워드 #광고
 
 ## 스레드 · 인스타 캡션용
-무과금 게임 미션 vs 소과금 페이백 미션, 시간 대비 실제 시급 기준으로 따져봤습니다.
+[추천인 링크 포함] 무과금 게임 미션 vs 소과금 페이백 미션, 시간 대비 실제 시급 기준으로 따져봤습니다.
 
 - 게임 미션은 무과금으로 끊어 먹기 좋은 초중반 구간과 결제 비용이 숨어 있는 후반·페이백 구간을 분리해서 봐야 손해를 막을 수 있습니다.
 - 판단 공식은 단순합니다: (현실 보상 - 과금 비용) ÷ 총 투자 시간 = 실제 순시급.
@@ -29,10 +29,10 @@ https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wag
 
 자세한 비교표·체크리스트는 아래 글에서 확인하세요.
 https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wage/
-#무과금게임 #페이백미션 #시급계산 #게임리워드
+#무과금게임 #페이백미션 #시급계산 #게임리워드 #광고
 
 ## 네이버 블로그 · 카페 · 브런치 요약용
-무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
+[추천인 링크 포함] 무과금 게임 미션 vs 소과금 페이백 미션: 시급 기준으로 거르는 법
 
 광고 속 최대 금액에 흔들리지 않고, 무과금 구간과 과금 페이백 구간의 실제 순수익·시급을 계산해 효율 좋은 미션만 고르는 기준을 정리했습니다.
 
@@ -46,4 +46,4 @@ https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wag
 - 소과금 페이백 미션이 진짜 이득인지 계산해 보고 싶은 분
 
 원문 전체 보기: https://nicomuco.github.io/reward-radar-pipeline/posts/f2p-vs-payback-hourly-wage/
-#무과금게임 #페이백미션 #시급계산 #게임리워드
+#무과금게임 #페이백미션 #시급계산 #게임리워드 #광고
