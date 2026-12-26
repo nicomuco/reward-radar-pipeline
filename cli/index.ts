@@ -7,6 +7,7 @@ import { runOgCommand } from "./commands/og.ts";
 import { runPostTelegramCommand } from "./commands/post-telegram.ts";
 import { runPublishCommand } from "./commands/publish.ts";
 import { runShareCommand } from "./commands/share.ts";
+import { runShortsCommand } from "./commands/shorts.ts";
 import { runWeeklyCommand } from "./commands/weekly.ts";
 
 function printHelp(): void {
@@ -23,6 +24,7 @@ function printHelp(): void {
   approve --slug <slug>                            검증 통과 초안 승인 이동 + 공유본 생성
   share --slug <slug> | --all                      텔레그램/X/스레드/블로그 공유 요약본 생성
   og [--slug <slug>]                               포스트별 1200x630 OG 대표 카드 PNG 생성
+  shorts (--slug <s> | --all) [--render]           9:16 세로형 쇼츠 대본·메타·MP4 자동 생성
   post-telegram [--dry-run] [--status] [--slug]    텔레그램 채널 자동 게시(사진·HTML·버튼)
   publish [--dry-run] [--message "..."]            검증·빌드·선별 스테이징 후 origin push
 `);
@@ -62,6 +64,9 @@ async function main(): Promise<void> {
       break;
     case "og":
       code = await runOgCommand(rest);
+      break;
+    case "shorts":
+      code = await runShortsCommand(rest);
       break;
     case "post-telegram":
       code = await runPostTelegramCommand(rest);
