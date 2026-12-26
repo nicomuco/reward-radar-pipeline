@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildShortScript } from "../cli/commands/shorts.ts";
+import { buildShortScript, normalizeNarrationForTts } from "../cli/commands/shorts.ts";
 import type { LinkItem } from "../cli/lib/types.ts";
 
 const sampleMd = `---
@@ -110,4 +110,8 @@ test("buildShortScript omits ad label when referral link is pending_affiliate", 
   assert.equal(bundle.hasReferral, false);
   assert.ok(!bundle.uploadTitle.includes("[추천인 링크 포함]"));
   assert.ok(!bundle.hashtags.includes("#광고"));
+});
+
+test("normalizeNarrationForTts converts math symbols for natural Korean TTS", () => {
+  assert.equal(normalizeNarrationForTts("A ÷ B = C · D"), "A 나누기 B 는 C, D");
 });
